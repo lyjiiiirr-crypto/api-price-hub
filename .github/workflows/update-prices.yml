@@ -43,12 +43,17 @@ jobs:
       - name: Fetch prices
         run: python main.py -o output -v
 
+      - name: Sync docs for branch-based Pages
+        run: |
+          rm -rf docs
+          cp -r output docs
+
       - name: Commit and push if changed
         if: github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output
+          git add output docs
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
@@ -64,7 +69,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./output
+          path: ./docs
 
       - name: Deploy to GitHub Pages
         id: deployment
