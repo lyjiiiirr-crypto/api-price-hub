@@ -5,6 +5,13 @@ on:
   schedule:
     # Run daily at 02:00 UTC
     - cron: "0 2 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "api_price_hub/**"
+      - "main.py"
+      - "requirements.txt"
+      - ".github/workflows/update-prices.yml"
 
 permissions:
   contents: write
@@ -37,6 +44,7 @@ jobs:
         run: python main.py -o output -v
 
       - name: Commit and push if changed
+        if: github.event_name != 'pull_request'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
