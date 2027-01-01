@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T08:59:20.741768+00:00",
+  "generated_at": "2027-01-01T09:22:43.889211+00:00",
   "summary": {
-    "total_models": 548,
+    "total_models": 528,
     "sources": [
       "openrouter",
       "ppio"
     ],
     "categories": {
-      "LLM": 389,
+      "LLM": 368,
       "VL": 22,
       "Image": 6,
-      "Video": 122,
-      "other": 9
+      "Video": 124,
+      "other": 8
     }
   },
   "items": [
@@ -351,8 +351,8 @@
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
       "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "category": "LLM",
-      "input_price": 0.3,
-      "output_price": 1.2,
+      "input_price": 0.15,
+      "output_price": 0.6,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -573,6 +573,21 @@
     {
       "source": "openrouter",
       "source_url": "https://openrouter.ai",
+      "model_id": "z-ai/glm-5.4:tee",
+      "model_name": "Z.ai: GLM 5.4 (TEE)",
+      "category": "Video",
+      "input_price": 1.4,
+      "output_price": 4.4,
+      "price_unit": "usd_per_1m_tokens",
+      "currency": "USD",
+      "context_window": 262144,
+      "raw": {
+        "id": "z-ai/glm-5.4:tee"
+      }
+    },
+    {
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai",
       "model_id": "amazon/ergo-1.0",
       "model_name": "Amazon Ergo",
       "category": "LLM",
@@ -591,8 +606,8 @@
       "model_id": "amazon/ergo-1.0:batch",
       "model_name": "Amazon Ergo (batch)",
       "category": "LLM",
-      "input_price": 0.5,
-      "output_price": 1.498,
+      "input_price": 0.40900000000000003,
+      "output_price": 1.226,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -1611,8 +1626,8 @@
       "model_id": "reflection/beam-1.0-501b-a23b",
       "model_name": "Reflection: Beam 1.0 501B A23B",
       "category": "LLM",
-      "input_price": 0.125,
-      "output_price": 0.39999999999999997,
+      "input_price": 0.26,
+      "output_price": 1.0,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -2361,8 +2376,8 @@
       "model_id": "~deepseek/deepseek-flash-latest",
       "model_name": "DeepSeek: DeepSeek Flash Latest",
       "category": "LLM",
-      "input_price": 0.3,
-      "output_price": 1.2,
+      "input_price": 0.15,
+      "output_price": 0.6,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -2511,8 +2526,8 @@
       "model_id": "deepseek/deepseek-v4.1-flash",
       "model_name": "DeepSeek: DeepSeek V4.1 Flash",
       "category": "LLM",
-      "input_price": 0.049999999999999996,
-      "output_price": 0.24,
+      "input_price": 0.13,
+      "output_price": 0.59,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -2646,8 +2661,8 @@
       "model_id": "google/gemini-3.8-flash",
       "model_name": "Google: Gemini 3.8 Flash",
       "category": "Video",
-      "input_price": 0.8250000000000001,
-      "output_price": 4.125,
+      "input_price": 1.6500000000000001,
+      "output_price": 8.25,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -2661,8 +2676,8 @@
       "model_id": "google/gemini-3.8-flash:batch",
       "model_name": "Google: Gemini 3.8 Flash (batch)",
       "category": "Video",
-      "input_price": 0.375,
-      "output_price": 1.875,
+      "input_price": 0.75,
+      "output_price": 3.75,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -2885,12 +2900,12 @@
       "source_url": "https://openrouter.ai",
       "model_id": "~z-ai/glm-latest:tee",
       "model_name": "Z.ai: GLM Latest (TEE)",
-      "category": "LLM",
-      "input_price": 1.7999999999999998,
-      "output_price": 5.75,
+      "category": "Video",
+      "input_price": 1.4,
+      "output_price": 4.4,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
-      "context_window": 1048576,
+      "context_window": 262144,
       "raw": {
         "id": "~z-ai/glm-latest:tee"
       }
@@ -3021,8 +3036,8 @@
       "model_id": "google/gemini-3.7-flash",
       "model_name": "Google: Gemini 3.7 Flash",
       "category": "Video",
-      "input_price": 0.75,
-      "output_price": 3.75,
+      "input_price": 1.5,
+      "output_price": 7.5,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -3036,8 +3051,8 @@
       "model_id": "google/gemini-3.7-flash:batch",
       "model_name": "Google: Gemini 3.7 Flash (batch)",
       "category": "Video",
-      "input_price": 0.375,
-      "output_price": 1.875,
+      "input_price": 0.75,
+      "output_price": 3.75,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -3336,8 +3351,8 @@
       "model_id": "google/gemini-3.6-flash",
       "model_name": "Google: Gemini 3.6 Flash",
       "category": "Video",
-      "input_price": 0.75,
-      "output_price": 3.75,
+      "input_price": 1.5,
+      "output_price": 7.5,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -3351,8 +3366,8 @@
       "model_id": "google/gemini-3.6-flash:batch",
       "model_name": "Google: Gemini 3.6 Flash (batch)",
       "category": "Video",
-      "input_price": 0.375,
-      "output_price": 1.875,
+      "input_price": 0.75,
+      "output_price": 3.75,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -4326,7 +4341,7 @@
       "model_id": "qwen/qwen3.6-27b",
       "model_name": "Qwen: Qwen3.6 27B",
       "category": "Video",
-      "input_price": 0.44999999999999996,
+      "input_price": 0.32,
       "output_price": 3.1999999999999997,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
@@ -4986,8 +5001,8 @@
       "model_id": "qwen/qwen3.5-27b",
       "model_name": "Qwen: Qwen3.5-27B",
       "category": "Video",
-      "input_price": 0.26,
-      "output_price": 2.6,
+      "input_price": 0.195,
+      "output_price": 1.56,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 262144,
@@ -5781,8 +5796,8 @@
       "model_id": "openai/gpt-oss-safeguard-20b",
       "model_name": "OpenAI: gpt-oss-safeguard-20b",
       "category": "LLM",
-      "input_price": 0.16999999999999998,
-      "output_price": 0.36,
+      "input_price": 0.07,
+      "output_price": 0.19999999999999998,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 131072,
@@ -6163,36 +6178,6 @@
       "context_window": 200000,
       "raw": {
         "id": "anthropic/claude-opus-4.1"
-      }
-    },
-    {
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai",
-      "model_id": "mistralai/codestral-2508",
-      "model_name": "Mistral: Codestral 2508",
-      "category": "LLM",
-      "input_price": 0.3,
-      "output_price": 0.8999999999999999,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "USD",
-      "context_window": 256000,
-      "raw": {
-        "id": "mistralai/codestral-2508"
-      }
-    },
-    {
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai",
-      "model_id": "mistralai/codestral-2508:batch",
-      "model_name": "Mistral: Codestral 2508 (batch)",
-      "category": "LLM",
-      "input_price": 0.15,
-      "output_price": 0.44999999999999996,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "USD",
-      "context_window": 256000,
-      "raw": {
-        "id": "mistralai/codestral-2508:batch"
       }
     },
     {
@@ -6823,21 +6808,6 @@
       "context_window": 127072,
       "raw": {
         "id": "perplexity/sonar"
-      }
-    },
-    {
-      "source": "openrouter",
-      "source_url": "https://openrouter.ai",
-      "model_id": "microsoft/phi-4",
-      "model_name": "Microsoft: Phi 4",
-      "category": "LLM",
-      "input_price": 0.07,
-      "output_price": 0.14,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "USD",
-      "context_window": 16384,
-      "raw": {
-        "id": "microsoft/phi-4"
       }
     },
     {
@@ -7683,21 +7653,6 @@
     {
       "source": "ppio",
       "source_url": "https://ppinfra.com",
-      "model_id": "moonshotai/kimi-k2.7-code",
-      "model_name": "Kimi K2.7 Code",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "moonshotai/kimi-k2.7-code"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
       "model_id": "minimax/minimax-m3",
       "model_name": "MiniMax-M3",
       "category": "LLM",
@@ -7708,21 +7663,6 @@
       "context_window": null,
       "raw": {
         "id": "minimax/minimax-m3"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "deepseek/deepseek-v4-pro",
-      "model_name": "DeepSeek V4 Pro",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "deepseek/deepseek-v4-pro"
       }
     },
     {
@@ -7833,21 +7773,6 @@
     {
       "source": "ppio",
       "source_url": "https://ppinfra.com",
-      "model_id": "stepfun/step-5-preview",
-      "model_name": "Step 5 Preview",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "stepfun/step-5-preview"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
       "model_id": "xiaomimimo/mimo-v2.6-flash",
       "model_name": "MiMo V2.6 Flash",
       "category": "other",
@@ -7923,51 +7848,6 @@
     {
       "source": "ppio",
       "source_url": "https://ppinfra.com",
-      "model_id": "qwen/qwen3.7-max",
-      "model_name": "Qwen3.7 Max",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "qwen/qwen3.7-max"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "qwen/qwen3.6-27b",
-      "model_name": "Qwen3.6 27B",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "qwen/qwen3.6-27b"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "moonshotai/kimi-k2.6",
-      "model_name": "Kimi K2.6",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "moonshotai/kimi-k2.6"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
       "model_id": "zai-org/glm-5.1",
       "model_name": "GLM 5.1",
       "category": "LLM",
@@ -7998,8 +7878,8 @@
     {
       "source": "ppio",
       "source_url": "https://ppinfra.com",
-      "model_id": "qwen/qwen3.5-122b-a10b",
-      "model_name": "Qwen3.5 122B A10B",
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "model_name": "Qwen3.5 397B A17B",
       "category": "LLM",
       "input_price": null,
       "output_price": null,
@@ -8007,22 +7887,7 @@
       "currency": "CNY",
       "context_window": null,
       "raw": {
-        "id": "qwen/qwen3.5-122b-a10b"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "qwen/qwen3.5-35b-a3b",
-      "model_name": "Qwen3.5 35B A3B",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "qwen/qwen3.5-35b-a3b"
+        "id": "qwen/qwen3.5-397b-a17b"
       }
     },
     {
@@ -8043,81 +7908,6 @@
     {
       "source": "ppio",
       "source_url": "https://ppinfra.com",
-      "model_id": "moonshotai/kimi-k2.5",
-      "model_name": "Kimi K2.5",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "moonshotai/kimi-k2.5"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "zai-org/glm-4.7-flash",
-      "model_name": "GLM 4.7 Flash",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "zai-org/glm-4.7-flash"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "zai-org/glm-4.7",
-      "model_name": "GLM 4.7",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "zai-org/glm-4.7"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "zai-org/autoglm-phone-9b-multilingual",
-      "model_name": "AutoGLM Phone 9B Multilingual",
-      "category": "other",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "zai-org/autoglm-phone-9b-multilingual"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "moonshotai/kimi-k2-thinking",
-      "model_name": "Kimi K2 Thinking",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "moonshotai/kimi-k2-thinking"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
       "model_id": "qwen/qwen3.6-35b-a3b",
       "model_name": "Qwen3.6 35B A3B",
       "category": "LLM",
@@ -8133,81 +7923,6 @@
     {
       "source": "ppio",
       "source_url": "https://ppinfra.com",
-      "model_id": "zai-org/glm-4.6v",
-      "model_name": "GLM 4.6v",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "zai-org/glm-4.6v"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "zai-org/glm-4.6",
-      "model_name": "GLM 4.6",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "zai-org/glm-4.6"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "moonshotai/kimi-k2-0905",
-      "model_name": "Kimi K2 Instruct 0905",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "moonshotai/kimi-k2-0905"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "moonshotai/kimi-k2-instruct",
-      "model_name": "Kimi K2 Instruct",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "moonshotai/kimi-k2-instruct"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "zai-org/glm-4.5v",
-      "model_name": "GLM 4.5V",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "zai-org/glm-4.5v"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
       "model_id": "ppio-4b",
       "model_name": "PPIO 4B",
       "category": "other",
@@ -8218,21 +7933,6 @@
       "context_window": null,
       "raw": {
         "id": "ppio-4b"
-      }
-    },
-    {
-      "source": "ppio",
-      "source_url": "https://ppinfra.com",
-      "model_id": "zai-org/glm-4.5-air",
-      "model_name": "GLM 4.5 Air",
-      "category": "LLM",
-      "input_price": null,
-      "output_price": null,
-      "price_unit": "usd_per_1m_tokens",
-      "currency": "CNY",
-      "context_window": null,
-      "raw": {
-        "id": "zai-org/glm-4.5-air"
       }
     }
   ]
