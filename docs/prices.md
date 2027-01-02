@@ -1,19 +1,19 @@
 # API Price Hub - 模型价格汇总
 
-> 生成时间(UTC): 2027-01-01 09:22:43
+> 生成时间(UTC): 2027-01-02 08:50:08
 
 ## 概览
 
 - 来源站点: openrouter, ppio
-- 模型总数: 528
-- 分类统计: LLM(368), VL(22), Image(6), Video(124), other(8)
+- 模型总数: 530
+- 分类统计: LLM(370), VL(22), Image(6), Video(124), other(8)
 
 > 排列方式：按 **分类** 列出模型，再按 **供应商（站点）价格从低到高** 排序。
 > 价格单位见 `单位` 列（默认 `usd_per_1m_tokens`；图片/视频/语音可能为 per image/minute/second/char/request）。
 
 ## 目录
 
-- [LLM](#llm) (363 个模型)
+- [LLM](#llm) (365 个模型)
 - [VL](#vl) (21 个模型)
 - [Image](#image) (6 个模型)
 - [Video](#video) (124 个模型)
@@ -46,17 +46,16 @@
 | `scaledown/summarize`<br>ScaleDown: Summarize | 1. [openrouter](https://openrouter.ai) | 0.04 | 0 | usd_per_1m_tokens | 1000000 |
 | `scaledown/toolcall-fast`<br>ScaleDown: Toolcall Fast | 1. [openrouter](https://openrouter.ai) | 0.04 | 0 | usd_per_1m_tokens | 100000 |
 | `mistralai/mistral-nemo`<br>Mistral: Mistral Nemo | 1. [openrouter](https://openrouter.ai) | 0.029 | 0.03 | usd_per_1m_tokens | 131072 |
-| `meta-llama/llama-3.1-8b-instruct`<br>Meta: Llama 3.1 8B Instruct | 1. [openrouter](https://openrouter.ai) | 0.02 | 0.04 | usd_per_1m_tokens | 131072 |
 | `mistralai/mistral-nemo:tee`<br>Mistral: Mistral Nemo (TEE) | 1. [openrouter](https://openrouter.ai) | 0.03 | 0.03 | usd_per_1m_tokens | 131072 |
 | `google/gemma-3-4b-it`<br>Google: Gemma 3 4B | 1. [openrouter](https://openrouter.ai) | 0.04 | 0.05 | usd_per_1m_tokens | 131072 |
 | `sao10k/l3-lunaris-8b`<br>Sao10K: Llama 3 8B Lunaris | 1. [openrouter](https://openrouter.ai) | 0.04 | 0.05 | usd_per_1m_tokens | 8192 |
 | `thinkingmachines/inkling-2-mini`<br>Thinking Machines: Inkling 2 Mini | 1. [openrouter](https://openrouter.ai) | 0.02475 | 0.099 | usd_per_1m_tokens | 1048576 |
+| `meta-llama/llama-3.1-8b-instruct`<br>Meta: Llama 3.1 8B Instruct | 1. [openrouter](https://openrouter.ai) | 0.05 | 0.08 | usd_per_1m_tokens | 131072 |
 | `mistralai/mistral-small-24b-instruct-2501`<br>Mistral: Mistral Small 3 | 1. [openrouter](https://openrouter.ai) | 0.05 | 0.08 | usd_per_1m_tokens | 32768 |
 | `openai/gpt-oss-20b:batch`<br>OpenAI: gpt-oss-20b (batch) | 1. [openrouter](https://openrouter.ai) | 0.024 | 0.112 | usd_per_1m_tokens | 131072 |
 | `mistralai/ministral-8b-2512:batch`<br>Mistral: Ministral 3 8B 2512 (batch) | 1. [openrouter](https://openrouter.ai) | 0.075 | 0.075 | usd_per_1m_tokens | 262144 |
 | `upstage/solar-mini-4-5`<br>Upstage: Solar Mini 4.5 | 1. [openrouter](https://openrouter.ai) | 0.03 | 0.12 | usd_per_1m_tokens | 524288 |
 | `openai/gpt-oss-20b`<br>OpenAI: gpt-oss-20b | 1. [openrouter](https://openrouter.ai) | 0.03 | 0.13 | usd_per_1m_tokens | 131072 |
-| `mistralai/mistral-5-nano`<br>Mistral: Mistral 5 Nano | 1. [openrouter](https://openrouter.ai) | 0.042 | 0.12 | usd_per_1m_tokens | 1048576 |
 | `openai/gpt-oss-120b:batch`<br>OpenAI: gpt-oss-120b (batch) | 1. [openrouter](https://openrouter.ai) | 0.0296 | 0.136 | usd_per_1m_tokens | 131072 |
 | `amazon/nova-micro-v1`<br>Amazon: Nova Micro 1.0 | 1. [openrouter](https://openrouter.ai) | 0.035 | 0.14 | usd_per_1m_tokens | 128000 |
 | `tencent/hy4.1-flash`<br>Tencent: Hy4.1 flash | 1. [openrouter](https://openrouter.ai) | 0.035 | 0.1405 | usd_per_1m_tokens | 1048576 |
@@ -77,6 +76,7 @@
 |  | 2. [ppio](https://ppinfra.com) | - | - | usd_per_1m_tokens | - |
 | `~deepseek/deepseek-v4-flash-latest`<br>DeepSeek: DeepSeek V4 Flash Latest | 1. [openrouter](https://openrouter.ai) | 0.06 | 0.18 | usd_per_1m_tokens | 1048576 |
 | `tencent/hy4-flash`<br>Tencent: Hy4 flash | 1. [openrouter](https://openrouter.ai) | 0.05 | 0.2 | usd_per_1m_tokens | 1048576 |
+| `upstage/solar-mini4`<br>Upstage: Solar Mini 4 | 1. [openrouter](https://openrouter.ai) | 0.05 | 0.2 | usd_per_1m_tokens | 524288 |
 | `deepseek/deepseek-v4-flash`<br>DeepSeek: DeepSeek V4 Flash 0423 | 1. [openrouter](https://openrouter.ai) | 0.09 | 0.18 | usd_per_1m_tokens | 1048576 |
 | `openai/gpt-oss-safeguard-20b`<br>OpenAI: gpt-oss-safeguard-20b | 1. [openrouter](https://openrouter.ai) | 0.07 | 0.2 | usd_per_1m_tokens | 131072 |
 | `mistralai/mistral-small-3.2-24b-instruct`<br>Mistral: Mistral Small 3.2 24B | 1. [openrouter](https://openrouter.ai) | 0.075 | 0.2 | usd_per_1m_tokens | 131072 |
@@ -91,9 +91,8 @@
 | `rekaai/reka-flash-3`<br>Reka Flash 3 | 1. [openrouter](https://openrouter.ai) | 0.1 | 0.2 | usd_per_1m_tokens | 65536 |
 | `subquadratic/subq-savant-1.5`<br>Subquadratic: SubQ Savant 1.5 | 1. [openrouter](https://openrouter.ai) | 0.05 | 0.25 | usd_per_1m_tokens | 4194304 |
 | `thinkingmachines/inkling-2-mini:tee`<br>Thinking Machines: Inkling 2 Mini (TEE) | 1. [openrouter](https://openrouter.ai) | 0.06 | 0.24 | usd_per_1m_tokens | 262144 |
-| `mistralai/mistral-5-flash`<br>Mistral: Mistral 5 Flash | 1. [openrouter](https://openrouter.ai) | 0.084 | 0.24 | usd_per_1m_tokens | 1048576 |
+| `mistralai/mistral-5-nano`<br>Mistral: Mistral 5 Nano | 1. [openrouter](https://openrouter.ai) | 0.084 | 0.24 | usd_per_1m_tokens | 1048576 |
 | `deepseek/deepseek-v4.1-flash-1017`<br>DeepSeek: DeepSeek V4.1 Flash 1017 | 1. [openrouter](https://openrouter.ai) | 0.04 | 0.3 | usd_per_1m_tokens | 1048576 |
-| `qwen/qwen3-coder-30b-a3b-instruct`<br>Qwen: Qwen3 Coder 30B A3B Instruct | 1. [openrouter](https://openrouter.ai) | 0.07 | 0.28 | usd_per_1m_tokens | 262144 |
 | `meta-llama/llama-guard-4-12b`<br>Meta: Llama Guard 4 12B | 1. [openrouter](https://openrouter.ai) | 0.18 | 0.18 | usd_per_1m_tokens | 163840 |
 | `qwen/qwen3-14b`<br>Qwen: Qwen3 14B | 1. [openrouter](https://openrouter.ai) | 0.12 | 0.24 | usd_per_1m_tokens | 40960 |
 | `qwen/qwen3-32b`<br>Qwen: Qwen3 32B | 1. [openrouter](https://openrouter.ai) | 0.08 | 0.28 | usd_per_1m_tokens | 131072 |
@@ -126,6 +125,7 @@
 | `qwen/qwen3-30b-a3b`<br>Qwen: Qwen3 30B A3B | 1. [openrouter](https://openrouter.ai) | 0.12 | 0.5 | usd_per_1m_tokens | 40960 |
 | `deepseek/deepseek-v3.2`<br>DeepSeek: DeepSeek V3.2 | 1. [openrouter](https://openrouter.ai) | 0.26 | 0.38 | usd_per_1m_tokens | 163840 |
 | `qwen/qwen3-235b-a22b-2507`<br>Qwen: Qwen3 235B A22B Instruct 2507 | 1. [openrouter](https://openrouter.ai) | 0.09 | 0.55 | usd_per_1m_tokens | 262144 |
+| `mistralai/mistral-5-flash`<br>Mistral: Mistral 5 Flash | 1. [openrouter](https://openrouter.ai) | 0.168 | 0.48 | usd_per_1m_tokens | 1048576 |
 | `deepseek/deepseek-v3.2-exp`<br>DeepSeek: DeepSeek V3.2 Exp | 1. [openrouter](https://openrouter.ai) | 0.27 | 0.41 | usd_per_1m_tokens | 163840 |
 | `openai/gpt-5.6-luna-pro:batch`<br>OpenAI: GPT-5.6 Luna Pro (batch) | 1. [openrouter](https://openrouter.ai) | 0.1 | 0.6 | usd_per_1m_tokens | 1050000 |
 | `openai/gpt-5.6-luna:batch`<br>OpenAI: GPT-5.6 Luna (batch) | 1. [openrouter](https://openrouter.ai) | 0.1 | 0.6 | usd_per_1m_tokens | 1050000 |
@@ -137,6 +137,7 @@
 |  | 2. [ppio](https://ppinfra.com) | - | - | usd_per_1m_tokens | - |
 | `liquid/lfm-2.5-24b-a2b`<br>LiquidAI: LFM2.5-24B-A2B | 1. [openrouter](https://openrouter.ai) | 0.05 | 0.7 | usd_per_1m_tokens | 128000 |
 | `mistralai/mistral-small-2603`<br>Mistral: Mistral Small 4 | 1. [openrouter](https://openrouter.ai) | 0.15 | 0.6 | usd_per_1m_tokens | 262144 |
+| `qwen/qwen3-coder-30b-a3b-instruct`<br>Qwen: Qwen3 Coder 30B A3B Instruct | 1. [openrouter](https://openrouter.ai) | 0.15 | 0.6 | usd_per_1m_tokens | 262144 |
 | `upstage/solar-pro4`<br>Upstage: Solar Pro 4 | 1. [openrouter](https://openrouter.ai) | 0.15 | 0.6 | usd_per_1m_tokens | 524288 |
 | `~deepseek/deepseek-flash-latest`<br>DeepSeek: DeepSeek Flash Latest | 1. [openrouter](https://openrouter.ai) | 0.15 | 0.6 | usd_per_1m_tokens | 1048576 |
 | `qwen/qwen-2.5-72b-instruct`<br>Qwen2.5 72B Instruct | 1. [openrouter](https://openrouter.ai) | 0.36 | 0.4 | usd_per_1m_tokens | 32768 |
@@ -216,6 +217,7 @@
 | `openai/gpt-6.1-terra-pro:batch`<br>OpenAI: GPT-6.1 Terra Pro (batch) | 1. [openrouter](https://openrouter.ai) | 0.5 | 2.5 | usd_per_1m_tokens | 1050000 |
 | `openai/gpt-6.1-terra:batch`<br>OpenAI: GPT-6.1 Terra (batch) | 1. [openrouter](https://openrouter.ai) | 0.5 | 2.5 | usd_per_1m_tokens | 1050000 |
 | `openai/gpt-audio-mini`<br>OpenAI: GPT Audio Mini | 1. [openrouter](https://openrouter.ai) | 0.6 | 2.4 | usd_per_1m_tokens | 128000 |
+| `river/river-1-base`<br>River: River-1 Base | 1. [openrouter](https://openrouter.ai) | 0.5 | 2.5 | usd_per_1m_tokens | 1048576 |
 | `tencent/hy4.1-flash:tee`<br>Tencent: Hy4.1 flash (TEE) | 1. [openrouter](https://openrouter.ai) | 0.6 | 2.4 | usd_per_1m_tokens | 1048576 |
 | `x-ai/grok-4.3:batch`<br>SpaceXSI: Grok 4.3 (batch) | 1. [openrouter](https://openrouter.ai) | 1 | 2 | usd_per_1m_tokens | 1000000 |
 | `moonshotai/kimi-k2.5`<br>MoonshotAI: Kimi K2.5 | 1. [openrouter](https://openrouter.ai) | 0.6 | 3 | usd_per_1m_tokens | 262144 |
@@ -230,6 +232,7 @@
 | `moonshotai/kimi-k2.6`<br>MoonshotAI: Kimi K2.6 | 1. [openrouter](https://openrouter.ai) | 0.65 | 3.41 | usd_per_1m_tokens | 262144 |
 | `moonshotai/kimi-k2.7-code`<br>MoonshotAI: Kimi K2.7 Code | 1. [openrouter](https://openrouter.ai) | 0.63 | 3.5 | usd_per_1m_tokens | 262144 |
 | `mistralai/mistral-medium-3-5:batch`<br>Mistral: Mistral Medium 3.5 (batch) | 1. [openrouter](https://openrouter.ai) | 0.75 | 3.75 | usd_per_1m_tokens | 262144 |
+| `z-ai/glm-5.1`<br>Z.ai: GLM 5.1 | 1. [openrouter](https://openrouter.ai) | 1.19 | 3.74 | usd_per_1m_tokens | 204800 |
 | `openai/gpt-4.1:batch`<br>OpenAI: GPT-4.1 (batch) | 1. [openrouter](https://openrouter.ai) | 1 | 4 | usd_per_1m_tokens | 1047576 |
 | `baidu/ernie-light-dt-1.0-intl`<br>Baidu: ERNIE-Light-DT-1.0 | 1. [openrouter](https://openrouter.ai) | 1.13 | 3.94 | usd_per_1m_tokens | 1024000 |
 | `openai/gpt-5.4-mini`<br>OpenAI: GPT-5.4 Mini | 1. [openrouter](https://openrouter.ai) | 0.75 | 4.5 | usd_per_1m_tokens | 400000 |
@@ -272,7 +275,6 @@
 | `x-ai/grok-4.6`<br>SpaceXSI: Grok 4.6 | 1. [openrouter](https://openrouter.ai) | 2 | 6 | usd_per_1m_tokens | 500000 |
 | `x-ai/grok-4.7`<br>SpaceXSI: Grok 4.7 | 1. [openrouter](https://openrouter.ai) | 2 | 6 | usd_per_1m_tokens | 500000 |
 | `~x-ai/grok-latest`<br>xAI: Grok Latest | 1. [openrouter](https://openrouter.ai) | 2 | 6 | usd_per_1m_tokens | 500000 |
-| `z-ai/glm-5.1`<br>Z.ai: GLM 5.1 | 1. [openrouter](https://openrouter.ai) | 1.95 | 6.2 | usd_per_1m_tokens | 204800 |
 | `z-ai/glm-5.1:tee`<br>Z.ai: GLM 5.1 (TEE) | 1. [openrouter](https://openrouter.ai) | 1.95 | 6.2 | usd_per_1m_tokens | 202752 |
 | `openai/gpt-5.4:batch`<br>OpenAI: GPT-5.4 (batch) | 1. [openrouter](https://openrouter.ai) | 1.25 | 7.5 | usd_per_1m_tokens | 1050000 |
 | `aion-labs/aion-3.0`<br>AionLabs: Aion-3.0 | 1. [openrouter](https://openrouter.ai) | 3 | 6 | usd_per_1m_tokens | 131072 |
@@ -444,6 +446,7 @@
 | `nvidia/nemotron-3.5-super-vl:free`<br>NVIDIA: Nemotron 3.5 Super VL (free) | 1. [openrouter](https://openrouter.ai) | 0 | 0 | usd_per_1m_tokens | 1000000 |
 | `z-ai/glm-5.3-flash:batch`<br>Z.ai: GLM 5.3 Flash (batch) | 1. [openrouter](https://openrouter.ai) | 0.023 | 0.068 | usd_per_1m_tokens | 1048576 |
 | `google/gemma-4-26b-a4b-it:tee`<br>Google: Gemma 4 26B A4B  (TEE) | 1. [openrouter](https://openrouter.ai) | 0.032 | 0.117 | usd_per_1m_tokens | 262144 |
+| `google/gemma-4-26b-a4b-it`<br>Google: Gemma 4 26B A4B  | 1. [openrouter](https://openrouter.ai) | 0.032878 | 0.120553 | usd_per_1m_tokens | 262144 |
 | `google/gemma-4-31b-it`<br>Google: Gemma 4 31B | 1. [openrouter](https://openrouter.ai) | 0.059 | 0.098 | usd_per_1m_tokens | 262144 |
 | `qwen/qwen3.7-flash`<br>Qwen: Qwen3.7 Flash | 1. [openrouter](https://openrouter.ai) | 0.03 | 0.13 | usd_per_1m_tokens | 1000000 |
 | `qwen/qwen4-35b-a3b`<br>Qwen: Qwen4 35B A3B | 1. [openrouter](https://openrouter.ai) | 0.02 | 0.15 | usd_per_1m_tokens | 1048576 |
@@ -451,7 +454,6 @@
 | `qwen/qwen4-35b-a3b:tee`<br>Qwen: Qwen4 35B A3B (TEE) | 1. [openrouter](https://openrouter.ai) | 0.029 | 0.175 | usd_per_1m_tokens | 1048576 |
 | `qwen/qwen3.5-9b`<br>Qwen: Qwen3.5-9B | 1. [openrouter](https://openrouter.ai) | 0.085 | 0.125 | usd_per_1m_tokens | 262144 |
 | `qwen/qwen4-35b-a3b:batch`<br>Qwen: Qwen4 35B A3B (batch) | 1. [openrouter](https://openrouter.ai) | 0.03 | 0.18 | usd_per_1m_tokens | 1048576 |
-| `google/gemma-4-26b-a4b-it`<br>Google: Gemma 4 26B A4B  | 1. [openrouter](https://openrouter.ai) | 0.0455 | 0.221 | usd_per_1m_tokens | 262144 |
 | `qwen/qwen3.5-flash-02-23`<br>Qwen: Qwen3.5-Flash | 1. [openrouter](https://openrouter.ai) | 0.065 | 0.26 | usd_per_1m_tokens | 1000000 |
 | `z-ai/glm-5.3-flash`<br>Z.ai: GLM 5.3 Flash | 1. [openrouter](https://openrouter.ai) | 0.075 | 0.25 | usd_per_1m_tokens | 1048576 |
 | `~z-ai/glm-flash-latest`<br>Z.ai: GLM Flash Latest | 1. [openrouter](https://openrouter.ai) | 0.075 | 0.25 | usd_per_1m_tokens | 1048576 |

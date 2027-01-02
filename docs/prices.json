@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T09:22:43.889211+00:00",
+  "generated_at": "2027-01-02T08:50:08.929112+00:00",
   "summary": {
-    "total_models": 528,
+    "total_models": 530,
     "sources": [
       "openrouter",
       "ppio"
     ],
     "categories": {
-      "LLM": 368,
+      "LLM": 370,
       "VL": 22,
       "Image": 6,
       "Video": 124,
@@ -15,6 +15,21 @@
     }
   },
   "items": [
+    {
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai",
+      "model_id": "river/river-1-base",
+      "model_name": "River: River-1 Base",
+      "category": "LLM",
+      "input_price": 0.5,
+      "output_price": 2.5,
+      "price_unit": "usd_per_1m_tokens",
+      "currency": "USD",
+      "context_window": 1048576,
+      "raw": {
+        "id": "river/river-1-base"
+      }
+    },
     {
       "source": "openrouter",
       "source_url": "https://openrouter.ai",
@@ -261,8 +276,8 @@
       "model_id": "mistralai/mistral-5-flash",
       "model_name": "Mistral: Mistral 5 Flash",
       "category": "LLM",
-      "input_price": 0.08399999999999999,
-      "output_price": 0.24,
+      "input_price": 0.16799999999999998,
+      "output_price": 0.48,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -276,8 +291,8 @@
       "model_id": "mistralai/mistral-5-nano",
       "model_name": "Mistral: Mistral 5 Nano",
       "category": "LLM",
-      "input_price": 0.041999999999999996,
-      "output_price": 0.12,
+      "input_price": 0.08399999999999999,
+      "output_price": 0.24,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 1048576,
@@ -2068,6 +2083,21 @@
       "context_window": 262144,
       "raw": {
         "id": "aion-labs/aion-3.5"
+      }
+    },
+    {
+      "source": "openrouter",
+      "source_url": "https://openrouter.ai",
+      "model_id": "upstage/solar-mini4",
+      "model_name": "Upstage: Solar Mini 4",
+      "category": "LLM",
+      "input_price": 0.049999999999999996,
+      "output_price": 0.19999999999999998,
+      "price_unit": "usd_per_1m_tokens",
+      "currency": "USD",
+      "context_window": 524288,
+      "raw": {
+        "id": "upstage/solar-mini4"
       }
     },
     {
@@ -4536,8 +4566,8 @@
       "model_id": "z-ai/glm-5.1",
       "model_name": "Z.ai: GLM 5.1",
       "category": "LLM",
-      "input_price": 1.95,
-      "output_price": 6.2,
+      "input_price": 1.19,
+      "output_price": 3.74,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 204800,
@@ -4566,8 +4596,8 @@
       "model_id": "google/gemma-4-26b-a4b-it",
       "model_name": "Google: Gemma 4 26B A4B ",
       "category": "Video",
-      "input_price": 0.0455,
-      "output_price": 0.221,
+      "input_price": 0.032878,
+      "output_price": 0.12055300000000001,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 262144,
@@ -6186,8 +6216,8 @@
       "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
       "model_name": "Qwen: Qwen3 Coder 30B A3B Instruct",
       "category": "LLM",
-      "input_price": 0.07,
-      "output_price": 0.28,
+      "input_price": 0.15,
+      "output_price": 0.6,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 262144,
@@ -7056,8 +7086,8 @@
       "model_id": "meta-llama/llama-3.1-8b-instruct",
       "model_name": "Meta: Llama 3.1 8B Instruct",
       "category": "LLM",
-      "input_price": 0.02,
-      "output_price": 0.04,
+      "input_price": 0.049999999999999996,
+      "output_price": 0.08,
       "price_unit": "usd_per_1m_tokens",
       "currency": "USD",
       "context_window": 131072,
